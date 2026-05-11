@@ -1,0 +1,15 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": {
+            "name": "StellatedStar",
+            "description": "20-pointed stellated icosahedron generated from canonical golden-ratio vertices, ready for 3D printing."
+        }
+    },
+    "version": "1.0.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}
